@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hash Cracker </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🔓 Client‑Side Hash Cracker</h1>
+    <p>Attempts to reverse MD5 or SHA1 hashes using a built‑in wordlist (top 1000 passwords).</p>
+
+    <div class="form-group">
+      <label for="hashInput">Hash to crack:</label>
+      <input type="text" id="hashInput" placeholder="e.g., 5f4dcc3b5aa765d61d8327deb882cf99">
+    </div>
+
+    <div class="form-group">
+      <label for="hashType">Hash type:</label>
+      <select id="hashType">
+        <option value="md5">MD5</option>
+        <option value="sha1">SHA1</option>
+      </select>
+    </div>
+
+    <button id="crackBtn">Crack Hash</button>
+
+    <div id="result" class="result"></div>
+    <div id="status" class="status"></div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
